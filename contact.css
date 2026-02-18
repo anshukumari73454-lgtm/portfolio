@@ -1,0 +1,61 @@
+body{
+    background-color: #463a4666;
+}
+.contact i{
+    margin-right:10px ;
+}
+h1{
+    border:3px solid black;
+    margin-left:300px;
+}
+.contact{
+    margin-top:50px;
+    padding: 50px;
+    margin-left:90px;
+}
+p{
+    font-size: 20px;
+}
+#form{
+    display:block;
+    border: 2px solid rgb(60, 60, 91);
+    justify-content: space-evenly;
+    width: 300px; 
+    margin-left:130px;
+    margin-top: 40px;
+
+}
+input{
+    height: 20px;
+    width:220px;
+    margin-left: 20px;
+    margin-top: 20px;
+    padding:10px;
+}
+#frname{
+    margin-left: 25px;
+    margin-top:30px;
+    padding:10px;
+    border-radius: 5px;
+}
+button{
+    height: 30px;
+    border-radius: 5px;
+    width: 80px;
+    font-size: 15px;
+    color: rgb(184, 164, 164);
+    cursor: pointer;
+    background-color: rgb(111, 81, 42);
+    margin: 30px;
+}
+h2{
+    
+    margin-left:500px;
+    font-size: 40px ;
+}
+.whole{
+    display: flex;
+}
+#connect{
+    margin-left: 30px;
+}

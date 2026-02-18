@@ -1,0 +1,12 @@
+li{
+    font-size: 20px;
+    margin: 10px;
+    color:rgb(87, 101, 207)
+}
+pre{
+    font-size: 15px;
+}
+body{
+    background-color:#f3e5f5;
+    background-image: url(../background.jpg);
+}
